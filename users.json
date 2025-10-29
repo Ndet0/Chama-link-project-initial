@@ -1,0 +1,7 @@
+{
+  "uid": "abc123",
+  "name": "John Doe",
+  "email": "john@example.com",
+  "role": "secretary",
+  "joinedAt": "2025-10-27T12:00:00Z"
+}
